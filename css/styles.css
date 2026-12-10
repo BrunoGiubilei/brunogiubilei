@@ -1143,6 +1143,55 @@ p {
   font-size: 0.92rem;
 }
 
+.timeline-ai {
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+.timeline-ai::before {
+  content: "▸ ";
+  color: var(--accent);
+}
+
+/* ----------------------------------- AI ----------------------------------- */
+.ai-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 6vw, 4rem);
+  align-items: start;
+  margin-top: 2.5rem;
+}
+
+.ai-layout .timeline-item::before {
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.ai-card {
+  padding: 1.35rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.ai-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+}
+
+.ai-card p {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
 /* --------------------------------- Contact -------------------------------- */
 .contact-card {
   display: grid;
@@ -1293,6 +1342,7 @@ p {
 @media (max-width: 960px) {
   .hero-inner,
   .section-grid,
+  .ai-layout,
   .contact-card {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1352,6 +1402,7 @@ p {
   }
 
   .field-search {
+    flex: none;
     min-width: 0;
   }
 

@@ -17,7 +17,7 @@
     en: {
       "meta.title": "Bruno Giubilei · Backend Developer",
       "meta.description":
-        "Backend developer with 15+ years of experience in ERP integrations, event-driven systems in Java, and data tooling with Python and PostgreSQL.",
+        "Backend developer with 15+ years of experience in ERP integrations, event-driven Java and data tooling - plus hands-on AI-assisted development since 2024.",
       "skip": "Skip to content",
       "lang.label": "Language",
 
@@ -25,6 +25,7 @@
       "nav.skills": "Skills",
       "nav.projects": "Projects",
       "nav.experience": "Experience",
+      "nav.ai": "AI",
       "nav.contact": "Contact",
 
       "hero.eyebrow": "Backend Developer · Minas Gerais, Brazil",
@@ -44,12 +45,19 @@
         "I specialize in ERP integrations (Protheus), webhook and queue-based systems in Java, and data tooling with Python, Streamlit and PostgreSQL. I started my career modernizing an ERP and building integrations with e-commerce platforms, and later worked at TOTVS, Topcon and UP Vendas.",
       "about.p3":
         "I also work across the stack with React, TypeScript, C#, MongoDB, Elasticsearch, AWS and Linux. Right now I'm studying event-driven architecture with Kafka and improving my open source projects.",
+      "about.p4":
+        "AI has been part of my daily work since 2024: GitHub Copilot at TOTVS (adopted on my own initiative), Gemini at Topcon, and a company-wide Claude ecosystem at UP Vendas. Today I work model-agnostic - OpenCode with DeepSeek, SubQ and Nemotron - more interested in picking the right model for each task than in loyalty to one vendor.",
       "about.cta": "Open to new opportunities.",
       "about.ctaLink": "Let's talk →",
 
       "skills.kicker": "02 · Skills",
       "skills.title": "The tools I reach for.",
       "skills.backend": "Backend",
+      "skills.ai": "AI in development",
+      "skills.multiModel": "Multi-model workflows",
+      "skills.promptContext": "Prompt & context engineering",
+      "skills.aiReview": "AI code review",
+      "skills.codingAgents": "Coding agents",
       "skills.messaging": "Messaging & events",
       "skills.integrations": "Integrations",
       "skills.data": "Data",
@@ -101,8 +109,30 @@
       "experience.topconRole": "Remote Developer",
       "experience.totvsRole": "Software Developer",
       "experience.duzaniRole": "Developer",
+      "experience.aiUpVendas": "AI: full Claude ecosystem embedded across the company",
+      "experience.aiTopcon": "AI: Gemini for day-to-day problem solving",
+      "experience.aiTotvs": "AI: GitHub Copilot adopted on my own initiative",
 
-      "contact.kicker": "05 · Contact",
+      "ai.kicker": "05 · AI in practice",
+      "ai.title": "How I actually use AI.",
+      "ai.intro":
+        "I watched AI go mainstream while building software for 15+ years. Since 2024 it is a working tool, not a chatbot: from one assistant, to a whole company ecosystem, to multiple models side by side.",
+      "ai.phase1": "Adopted on my own initiative to speed up ERP integration work.",
+      "ai.phase2": "Used to untangle problems and explore fixes faster.",
+      "ai.phase3Role": "Claude ecosystem",
+      "ai.phase3": "The whole company worked inside one AI ecosystem: chat, code and review in the same flow.",
+      "ai.phase4When": "2026 – now",
+      "ai.phase4": "Multi-model by choice: comparing models per task instead of trusting a single vendor.",
+      "ai.c1Title": "The right tool per phase",
+      "ai.c1Text": "Autocomplete, chat, an agent ecosystem, multiple models: each stage solved a different bottleneck.",
+      "ai.c2Title": "Context beats prompt",
+      "ai.c2Text": "What you feed the model - code, docs, constraints - matters more than clever wording.",
+      "ai.c3Title": "AI proposes, I validate",
+      "ai.c3Text": "Every suggestion goes through review, tests and ownership. Nothing ships unread.",
+      "ai.c4Title": "Multi-model by default",
+      "ai.c4Text": "Different models for different jobs, with no lock-in to a single provider.",
+
+      "contact.kicker": "06 · Contact",
       "contact.title": "Let's build something reliable.",
       "contact.lead":
         "I'm open to backend, integration and data engineering roles, remote or around Minas Gerais. The fastest way to reach me is email.",
@@ -136,7 +166,7 @@
     pt: {
       "meta.title": "Bruno Giubilei · Desenvolvedor Backend",
       "meta.description":
-        "Desenvolvedor backend com mais de 15 anos de experiência em integrações com ERP, sistemas orientados a eventos em Java e ferramentas de dados com Python e PostgreSQL.",
+        "Desenvolvedor backend com mais de 15 anos de experiência em integrações com ERP, Java orientado a eventos e ferramentas de dados - além de uso prático de IA no desenvolvimento desde 2024.",
       "skip": "Pular para o conteúdo",
       "lang.label": "Idioma",
 
@@ -144,6 +174,7 @@
       "nav.skills": "Habilidades",
       "nav.projects": "Projetos",
       "nav.experience": "Experiência",
+      "nav.ai": "IA",
       "nav.contact": "Contato",
 
       "hero.eyebrow": "Desenvolvedor Backend · Minas Gerais, Brasil",
@@ -163,12 +194,19 @@
         "Me especializo em integrações com ERP (Protheus), sistemas baseados em webhooks e filas em Java, e ferramentas de dados com Python, Streamlit e PostgreSQL. Comecei a carreira modernizando um ERP e criando integrações com plataformas de e-commerce, e depois passei por TOTVS, Topcon e UP Vendas.",
       "about.p3":
         "Também trabalho em toda a stack com React, TypeScript, C#, MongoDB, Elasticsearch, AWS e Linux. Agora estou estudando arquitetura orientada a eventos com Kafka e melhorando meus projetos open source.",
+      "about.p4":
+        "A IA faz parte do meu trabalho diário desde 2024: GitHub Copilot na TOTVS (adotado por conta própria), Gemini na Topcon e o ecossistema Claude embarcado na empresa toda na UP Vendas. Hoje trabalho de forma agnóstica de modelo - OpenCode com DeepSeek, SubQ e Nemotron - mais interessado em escolher o modelo certo para cada tarefa do que em fidelidade a um fornecedor.",
       "about.cta": "Aberto a novas oportunidades.",
       "about.ctaLink": "Vamos conversar →",
 
       "skills.kicker": "02 · Habilidades",
       "skills.title": "As ferramentas que eu uso.",
       "skills.backend": "Backend",
+      "skills.ai": "IA no desenvolvimento",
+      "skills.multiModel": "Fluxos multi-modelo",
+      "skills.promptContext": "Engenharia de prompt e contexto",
+      "skills.aiReview": "Revisão de código com IA",
+      "skills.codingAgents": "Agentes de código",
       "skills.messaging": "Mensageria e eventos",
       "skills.integrations": "Integrações",
       "skills.data": "Dados",
@@ -220,8 +258,30 @@
       "experience.topconRole": "Desenvolvedor Remoto",
       "experience.totvsRole": "Desenvolvedor de Software",
       "experience.duzaniRole": "Desenvolvedor",
+      "experience.aiUpVendas": "IA: ecossistema Claude completo embarcado na empresa toda",
+      "experience.aiTopcon": "IA: Gemini na resolução de problemas do dia a dia",
+      "experience.aiTotvs": "IA: GitHub Copilot adotado por conta própria",
 
-      "contact.kicker": "05 · Contato",
+      "ai.kicker": "05 · IA na prática",
+      "ai.title": "Como eu uso IA de verdade.",
+      "ai.intro":
+        "Vi a IA virar mainstream enquanto construía software há mais de 15 anos. Desde 2024 ela é ferramenta de trabalho, não chatbot: de um único assistente, para um ecossistema na empresa toda, e agora vários modelos lado a lado.",
+      "ai.phase1": "Adotado por conta própria para acelerar o trabalho de integração com ERP.",
+      "ai.phase2": "Usado para destrinchar problemas e explorar correções mais rápido.",
+      "ai.phase3Role": "Ecossistema Claude",
+      "ai.phase3": "A empresa toda trabalhando dentro de um ecossistema de IA: chat, código e revisão no mesmo fluxo.",
+      "ai.phase4When": "2026 – hoje",
+      "ai.phase4": "Multi-modelo por escolha: comparando modelos por tarefa em vez de confiar em um único fornecedor.",
+      "ai.c1Title": "A ferramenta certa por fase",
+      "ai.c1Text": "Autocomplete, chat, ecossistema de agentes, vários modelos: cada etapa resolveu um gargalo diferente.",
+      "ai.c2Title": "Contexto vale mais que prompt",
+      "ai.c2Text": "O que você entrega ao modelo - código, documentação, restrições - importa mais do que a frase bonita.",
+      "ai.c3Title": "A IA propõe, eu valido",
+      "ai.c3Text": "Toda sugestão passa por revisão, testes e responsabilidade. Nada vai para o ar sem leitura.",
+      "ai.c4Title": "Multi-modelo por padrão",
+      "ai.c4Text": "Modelos diferentes para trabalhos diferentes, sem lock-in de fornecedor.",
+
+      "contact.kicker": "06 · Contato",
       "contact.title": "Vamos construir algo confiável.",
       "contact.lead":
         "Estou aberto a vagas de backend, integração e engenharia de dados, remoto ou perto de Minas Gerais. O jeito mais rápido de falar comigo é por e-mail.",
@@ -255,7 +315,7 @@
     es: {
       "meta.title": "Bruno Giubilei · Desarrollador Backend",
       "meta.description":
-        "Desarrollador backend con más de 15 años de experiencia en integraciones con ERP, sistemas orientados a eventos en Java y herramientas de datos con Python y PostgreSQL.",
+        "Desarrollador backend con más de 15 años de experiencia en integraciones con ERP, Java orientado a eventos y herramientas de datos - además de uso práctico de IA en el desarrollo desde 2024.",
       "skip": "Saltar al contenido",
       "lang.label": "Idioma",
 
@@ -263,6 +323,7 @@
       "nav.skills": "Habilidades",
       "nav.projects": "Proyectos",
       "nav.experience": "Experiencia",
+      "nav.ai": "IA",
       "nav.contact": "Contacto",
 
       "hero.eyebrow": "Desarrollador Backend · Minas Gerais, Brasil",
@@ -282,12 +343,19 @@
         "Me especializo en integraciones con ERP (Protheus), sistemas basados en webhooks y colas en Java, y herramientas de datos con Python, Streamlit y PostgreSQL. Empecé mi carrera modernizando un ERP y creando integraciones con plataformas de e-commerce, y luego pasé por TOTVS, Topcon y UP Vendas.",
       "about.p3":
         "También trabajo en todo el stack con React, TypeScript, C#, MongoDB, Elasticsearch, AWS y Linux. Ahora estoy estudiando arquitectura orientada a eventos con Kafka y mejorando mis proyectos open source.",
+      "about.p4":
+        "La IA es parte de mi trabajo diario desde 2024: GitHub Copilot en TOTVS (adoptado por iniciativa propia), Gemini en Topcon y el ecosistema de Claude embarcado en toda la empresa en UP Vendas. Hoy trabajo de forma agnóstica al modelo - OpenCode con DeepSeek, SubQ y Nemotron - más interesado en elegir el modelo correcto para cada tarea que en la fidelidad a un proveedor.",
       "about.cta": "Abierto a nuevas oportunidades.",
       "about.ctaLink": "Hablemos →",
 
       "skills.kicker": "02 · Habilidades",
       "skills.title": "Las herramientas que uso.",
       "skills.backend": "Backend",
+      "skills.ai": "IA en el desarrollo",
+      "skills.multiModel": "Flujos multi-modelo",
+      "skills.promptContext": "Ingeniería de prompt y contexto",
+      "skills.aiReview": "Revisión de código con IA",
+      "skills.codingAgents": "Agentes de código",
       "skills.messaging": "Mensajería y eventos",
       "skills.integrations": "Integraciones",
       "skills.data": "Datos",
@@ -339,8 +407,30 @@
       "experience.topconRole": "Desarrollador Remoto",
       "experience.totvsRole": "Desarrollador de Software",
       "experience.duzaniRole": "Desarrollador",
+      "experience.aiUpVendas": "IA: ecosistema Claude completo embarcado en toda la empresa",
+      "experience.aiTopcon": "IA: Gemini para resolver problemas del día a día",
+      "experience.aiTotvs": "IA: GitHub Copilot adoptado por iniciativa propia",
 
-      "contact.kicker": "05 · Contacto",
+      "ai.kicker": "05 · IA en la práctica",
+      "ai.title": "Cómo uso IA de verdad.",
+      "ai.intro":
+        "Vi la IA volverse mainstream mientras construía software durante más de 15 años. Desde 2024 es una herramienta de trabajo, no un chatbot: de un solo asistente, a un ecosistema en toda la empresa, y ahora varios modelos en paralelo.",
+      "ai.phase1": "Adoptado por iniciativa propia para acelerar el trabajo de integración con ERP.",
+      "ai.phase2": "Usado para desenredar problemas y explorar correcciones más rápido.",
+      "ai.phase3Role": "Ecosistema Claude",
+      "ai.phase3": "Toda la empresa trabajaba dentro de un ecosistema de IA: chat, código y revisión en el mismo flujo.",
+      "ai.phase4When": "2026 – hoy",
+      "ai.phase4": "Multi-modelo por elección: comparando modelos por tarea en lugar de confiar en un solo proveedor.",
+      "ai.c1Title": "La herramienta correcta por fase",
+      "ai.c1Text": "Autocompletado, chat, ecosistema de agentes, varios modelos: cada etapa resolvió un cuello de botella distinto.",
+      "ai.c2Title": "El contexto vale más que el prompt",
+      "ai.c2Text": "Lo que le das al modelo - código, documentación, restricciones - importa más que la frase ingeniosa.",
+      "ai.c3Title": "La IA propone, yo valido",
+      "ai.c3Text": "Toda sugerencia pasa por revisión, pruebas y responsabilidad. Nada sale sin ser leído.",
+      "ai.c4Title": "Multi-modelo por defecto",
+      "ai.c4Text": "Modelos diferentes para trabajos diferentes, sin dependencia de un solo proveedor.",
+
+      "contact.kicker": "06 · Contacto",
       "contact.title": "Construyamos algo confiable.",
       "contact.lead":
         "Estoy abierto a puestos de backend, integración e ingeniería de datos, en remoto o cerca de Minas Gerais. La forma más rápida de contactarme es por email.",

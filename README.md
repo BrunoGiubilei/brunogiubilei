@@ -8,6 +8,7 @@ I build reliable backends, ERP integrations and the data tools around them:
 - 🧩 ERP integrations (Protheus) and e-commerce
 - ⚙️ Event-driven systems with Java, Spring Boot, Kafka and PostgreSQL
 - 📊 Data tooling with Python, Streamlit and SQL
+- 🤖 AI-assisted development since 2024: Copilot, Gemini, Claude and multi-model setups (OpenCode)
 
 ## Featured work
 
