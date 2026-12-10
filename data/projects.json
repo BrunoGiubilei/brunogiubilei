@@ -1,10 +1,84 @@
 {
-  "generatedAt": "2026-12-10T00:39:51.464Z",
+  "generatedAt": "2026-12-10T01:07:23.934Z",
   "owner": "BrunoGiubilei",
   "projects": [
     {
+      "repo": "webhooks",
+      "featured": true,
+      "spotlight": true,
+      "tagline": "A webhook receiver and ERP event processor built with Spring Boot, Kafka and PostgreSQL.",
+      "problem": "ERP events arrive as signed webhooks and can never be lost or applied twice. This is an idempotent, observable Kafka pipeline with retries, a dead-letter topic and an ops console.",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "PostgreSQL",
+        "Kubernetes",
+        "Observability"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Um receptor de webhooks e processador de eventos de ERP feito com Spring Boot, Kafka e PostgreSQL.",
+          "problem": "Eventos de ERP chegam como webhooks assinados e não podem se perder nem ser aplicados duas vezes. É um pipeline Kafka idempotente e observável, com retries, tópico de dead letter e console de operação."
+        },
+        "es": {
+          "tagline": "Un receptor de webhooks y procesador de eventos de ERP hecho con Spring Boot, Kafka y PostgreSQL.",
+          "problem": "Los eventos de ERP llegan como webhooks firmados y no pueden perderse ni aplicarse dos veces. Es un pipeline Kafka idempotente y observable, con reintentos, tópico de dead letter y consola de operación."
+        }
+      },
+      "name": "webhooks",
+      "description": "",
+      "url": "https://github.com/BrunoGiubilei/webhooks",
+      "homepage": null,
+      "language": "Java",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-10T01:02:12Z",
+      "createdAt": "2026-12-10T00:57:51Z",
+      "archived": false,
+      "license": null,
+      "languages": [
+        {
+          "name": "Java",
+          "percent": 50.5
+        },
+        {
+          "name": "TypeScript",
+          "percent": 34.3
+        },
+        {
+          "name": "Shell",
+          "percent": 10.3
+        },
+        {
+          "name": "Python",
+          "percent": 4.4
+        },
+        {
+          "name": "Dockerfile",
+          "percent": 0.3
+        },
+        {
+          "name": "PLpgSQL",
+          "percent": 0.1
+        },
+        {
+          "name": "HTML",
+          "percent": 0.1
+        },
+        {
+          "name": "CSS",
+          "percent": 0.1
+        }
+      ]
+    },
+    {
       "repo": "vlc-ui",
       "featured": true,
+      "spotlight": false,
       "tagline": "A modern VLC interface built with PySide6, QML and libVLC.",
       "problem": "VLC is powerful but looks dated. I rebuilt its interface around a community Figma redesign: a cleaner player that still speaks native libVLC.",
       "demoUrl": null,
@@ -56,6 +130,7 @@
     {
       "repo": "ciri",
       "featured": true,
+      "spotlight": false,
       "tagline": "Make Linux Mint Cinnamon behave like niri.",
       "problem": "I liked niri's mouse-driven window workflow, workspace scrolling and keyboard-first shortcuts, but not the idea of leaving Cinnamon. This brings those ideas to a traditional desktop.",
       "demoUrl": null,
@@ -116,6 +191,7 @@
     {
       "repo": "meu-treino",
       "featured": true,
+      "spotlight": false,
       "tagline": "A workout tracker for the gym.",
       "problem": "Paper workout sheets get lost and are easy to get wrong. This app keeps the training plan, sets and progress in one place.",
       "demoUrl": "https://brunogiubilei.github.io/meu-treino/",
@@ -169,6 +245,7 @@
     {
       "repo": "SpectrumChoice",
       "featured": false,
+      "spotlight": false,
       "tagline": "A 2D puzzle-platformer built with Phaser 4, TypeScript and Vite.",
       "problem": "",
       "demoUrl": null,
@@ -204,6 +281,7 @@
     {
       "repo": "leitorRFID",
       "featured": false,
+      "spotlight": false,
       "tagline": "An RFID-powered interactive showcase: bring a tagged garment and the screen shows its look.",
       "problem": "",
       "demoUrl": null,
@@ -256,6 +334,7 @@
     {
       "repo": "Ghanor",
       "featured": false,
+      "spotlight": false,
       "tagline": "A 2D platformer set in the world of Ghanor, inspired by the Jovem Nerd RPG campaigns.",
       "problem": "",
       "demoUrl": null,
@@ -308,6 +387,7 @@
     {
       "repo": "JogoCarro",
       "featured": false,
+      "spotlight": false,
       "tagline": "A car-dodging game made with plain canvas, HTML and JavaScript.",
       "problem": "",
       "demoUrl": "https://brunogiubilei.github.io/jogocarro/",
