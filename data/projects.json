@@ -1,0 +1,349 @@
+{
+  "generatedAt": "2026-12-10T00:39:51.464Z",
+  "owner": "BrunoGiubilei",
+  "projects": [
+    {
+      "repo": "vlc-ui",
+      "featured": true,
+      "tagline": "A modern VLC interface built with PySide6, QML and libVLC.",
+      "problem": "VLC is powerful but looks dated. I rebuilt its interface around a community Figma redesign: a cleaner player that still speaks native libVLC.",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "Python",
+        "PySide6",
+        "QML",
+        "libVLC",
+        "Desktop"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Uma interface moderna para o VLC, feita com PySide6, QML e libVLC.",
+          "problem": "O VLC é poderoso, mas tem cara de antigo. Reconstruí sua interface a partir de um redesign comunitário no Figma: um player mais limpo que continua falando com o libVLC nativo."
+        },
+        "es": {
+          "tagline": "Una interfaz moderna para VLC, construida con PySide6, QML y libVLC.",
+          "problem": "VLC es potente pero se ve anticuado. Reconstruí su interfaz a partir de un rediseño comunitario en Figma: un reproductor más limpio que sigue hablando con libVLC nativo."
+        }
+      },
+      "name": "vlc-ui",
+      "description": "Modern VLC interface built with PySide6/QML and libVLC, based on a community Figma redesign.",
+      "url": "https://github.com/BrunoGiubilei/vlc-ui",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-06T01:48:19Z",
+      "createdAt": "2026-10-16T02:08:52Z",
+      "archived": false,
+      "license": "MIT",
+      "languages": [
+        {
+          "name": "Python",
+          "percent": 75.5
+        },
+        {
+          "name": "QML",
+          "percent": 21.9
+        },
+        {
+          "name": "Shell",
+          "percent": 2.6
+        }
+      ]
+    },
+    {
+      "repo": "ciri",
+      "featured": true,
+      "tagline": "Make Linux Mint Cinnamon behave like niri.",
+      "problem": "I liked niri's mouse-driven window workflow, workspace scrolling and keyboard-first shortcuts, but not the idea of leaving Cinnamon. This brings those ideas to a traditional desktop.",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "Shell",
+        "Linux",
+        "Cinnamon",
+        "Window Manager",
+        "Productivity"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Faz o Linux Mint Cinnamon se comportar como o niri.",
+          "problem": "Eu gostava do fluxo de janelas do niri, da rolagem de workspaces e dos atalhos de teclado, mas não da ideia de abandonar o Cinnamon. Este projeto leva essas ideias para um desktop tradicional."
+        },
+        "es": {
+          "tagline": "Hace que Linux Mint Cinnamon se comporte como niri.",
+          "problem": "Me gustaba el flujo de ventanas de niri, el desplazamiento de espacios de trabajo y los atajos de teclado, pero no la idea de abandonar Cinnamon. Este proyecto lleva esas ideas a un escritorio tradicional."
+        }
+      },
+      "name": "ciri",
+      "description": "Make Linux Mint Cinnamon behave like niri! Bring mouse-driven window workflows, workspace scrolling, and keyboard-friendly shortcuts to your traditional desktop. ",
+      "url": "https://github.com/BrunoGiubilei/ciri",
+      "homepage": null,
+      "language": "Shell",
+      "topics": [
+        "cinnamon",
+        "customization",
+        "linux-mint",
+        "niri-rice",
+        "productivity",
+        "tiling-workflow",
+        "window-manager",
+        "workspace-switcher"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T12:55:01Z",
+      "createdAt": "2026-12-04T13:41:15Z",
+      "archived": false,
+      "license": null,
+      "languages": [
+        {
+          "name": "Shell",
+          "percent": 50.1
+        },
+        {
+          "name": "CSS",
+          "percent": 44.2
+        },
+        {
+          "name": "Python",
+          "percent": 5.8
+        }
+      ]
+    },
+    {
+      "repo": "meu-treino",
+      "featured": true,
+      "tagline": "A workout tracker for the gym.",
+      "problem": "Paper workout sheets get lost and are easy to get wrong. This app keeps the training plan, sets and progress in one place.",
+      "demoUrl": "https://brunogiubilei.github.io/meu-treino/",
+      "image": null,
+      "tags": [
+        "JavaScript",
+        "Web App",
+        "GitHub Pages"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Um app de treino para a academia.",
+          "problem": "Fichas de treino em papel se perdem e são fáceis de errar. Este app mantém o plano de treino, as séries e o progresso em um só lugar."
+        },
+        "es": {
+          "tagline": "Una app de entrenamiento para el gimnasio.",
+          "problem": "Las fichas de entrenamiento en papel se pierden y son fáciles de equivocar. Esta app mantiene el plan, las series y el progreso en un solo lugar."
+        }
+      },
+      "name": "meu-treino",
+      "description": "Aplicativo para ficha de academia",
+      "url": "https://github.com/BrunoGiubilei/meu-treino",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T01:34:45Z",
+      "createdAt": "2026-10-20T12:59:43Z",
+      "archived": false,
+      "license": "MIT",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "percent": 74
+        },
+        {
+          "name": "CSS",
+          "percent": 23.7
+        },
+        {
+          "name": "HTML",
+          "percent": 1.7
+        },
+        {
+          "name": "Shell",
+          "percent": 0.7
+        }
+      ]
+    },
+    {
+      "repo": "SpectrumChoice",
+      "featured": false,
+      "tagline": "A 2D puzzle-platformer built with Phaser 4, TypeScript and Vite.",
+      "problem": "",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "Phaser",
+        "TypeScript",
+        "Vite",
+        "Game"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Um jogo de plataforma 2D de puzzle e precisão, feito com Phaser 4, TypeScript e Vite."
+        },
+        "es": {
+          "tagline": "Un juego de plataformas 2D de puzles y precisión, hecho con Phaser 4, TypeScript y Vite."
+        }
+      },
+      "name": "SpectrumChoice",
+      "description": "Jogo plataforma",
+      "url": "https://github.com/BrunoGiubilei/SpectrumChoice",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T12:27:23Z",
+      "createdAt": "2020-07-19T16:30:38Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "languages": []
+    },
+    {
+      "repo": "leitorRFID",
+      "featured": false,
+      "tagline": "An RFID-powered interactive showcase: bring a tagged garment and the screen shows its look.",
+      "problem": "",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "Python",
+        "Framework7",
+        "RFID",
+        "JavaScript"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Uma vitrine interativa com leitor RFID: o cliente aproxima uma peça e a tela mostra o look e os produtos."
+        },
+        "es": {
+          "tagline": "Un escaparate interactivo con lector RFID: el cliente acerca una prenda y la pantalla muestra el look y los productos."
+        }
+      },
+      "name": "leitorRFID",
+      "description": "Exemplo de uso do leitor RFID com interface WEB e middleware feito em python",
+      "url": "https://github.com/BrunoGiubilei/leitorRFID",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T01:11:59Z",
+      "createdAt": "2019-11-08T13:35:50Z",
+      "archived": false,
+      "license": null,
+      "languages": [
+        {
+          "name": "JavaScript",
+          "percent": 69.6
+        },
+        {
+          "name": "CSS",
+          "percent": 30
+        },
+        {
+          "name": "HTML",
+          "percent": 0.4
+        },
+        {
+          "name": "Python",
+          "percent": 0
+        }
+      ]
+    },
+    {
+      "repo": "Ghanor",
+      "featured": false,
+      "tagline": "A 2D platformer set in the world of Ghanor, inspired by the Jovem Nerd RPG campaigns.",
+      "problem": "",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "Game",
+        "RPG"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Um jogo de plataforma ambientado no Mundo de Ghanor, universo dos Nerdcasts de RPG da Jovem Nerd."
+        },
+        "es": {
+          "tagline": "Un juego de plataformas ambientado en el mundo de Ghanor, el universo de los Nerdcasts de RPG de Jovem Nerd."
+        }
+      },
+      "name": "Ghanor",
+      "description": "",
+      "url": "https://github.com/BrunoGiubilei/Ghanor",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T15:14:06Z",
+      "createdAt": "2023-02-22T04:19:38Z",
+      "archived": false,
+      "license": null,
+      "languages": [
+        {
+          "name": "JavaScript",
+          "percent": 97.4
+        },
+        {
+          "name": "Python",
+          "percent": 1.6
+        },
+        {
+          "name": "HTML",
+          "percent": 0.8
+        },
+        {
+          "name": "CSS",
+          "percent": 0.2
+        }
+      ]
+    },
+    {
+      "repo": "JogoCarro",
+      "featured": false,
+      "tagline": "A car-dodging game made with plain canvas, HTML and JavaScript.",
+      "problem": "",
+      "demoUrl": "https://brunogiubilei.github.io/jogocarro/",
+      "image": null,
+      "tags": [
+        "HTML",
+        "JavaScript",
+        "Canvas",
+        "Game"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Um jogo de desviar de carros feito em canvas puro, HTML e JavaScript."
+        },
+        "es": {
+          "tagline": "Un juego de esquivar coches hecho con canvas puro, HTML y JavaScript."
+        }
+      },
+      "name": "JogoCarro",
+      "description": "Jogo Carro",
+      "url": "https://github.com/BrunoGiubilei/JogoCarro",
+      "homepage": "https://brunogiubilei.github.io/JogoCarro/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T01:05:43Z",
+      "createdAt": "2018-06-27T23:11:44Z",
+      "archived": false,
+      "license": null,
+      "languages": [
+        {
+          "name": "HTML",
+          "percent": 100
+        }
+      ]
+    }
+  ]
+}

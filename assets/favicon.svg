@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bruno Giubilei">
+  <rect width="64" height="64" rx="14" fill="#17121e" />
+  <path d="M17 21l11 11-11 11" fill="none" stroke="#a78bfa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M34 43h14" fill="none" stroke="#f0eaf6" stroke-width="5" stroke-linecap="round" />
+</svg>

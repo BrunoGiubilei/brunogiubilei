@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Bruno Giubilei · Backend Developer</title>
+    <meta
+      name="description"
+      content="Backend developer with 15+ years of experience in ERP integrations, event-driven systems in Java, and data tooling with Python and PostgreSQL."
+    />
+    <meta name="author" content="Bruno Giubilei" />
+    <link rel="canonical" href="https://brunogiubilei.github.io/brunogiubilei/" />
+
+    <meta name="theme-color" content="#121014" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f4fb" media="(prefers-color-scheme: light)" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bruno Giubilei" />
+    <meta property="og:title" content="Bruno Giubilei · Backend Developer" />
+    <meta
+      property="og:description"
+      content="ERP integrations, event-driven backends and data tools. 15+ years building software that keeps businesses running."
+    />
+    <meta property="og:url" content="https://brunogiubilei.github.io/brunogiubilei/" />
+    <meta property="og:image" content="https://brunogiubilei.github.io/brunogiubilei/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bruno Giubilei, Backend Developer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@BrunoGiubilei" />
+    <meta name="twitter:title" content="Bruno Giubilei · Backend Developer" />
+    <meta
+      name="twitter:description"
+      content="ERP integrations, event-driven backends and data tools. 15+ years building software that keeps businesses running."
+    />
+    <meta name="twitter:image" content="https://brunogiubilei.github.io/brunogiubilei/assets/og-image.png" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script>
+      // Set the theme before painting to avoid a flash of the wrong colors.
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("theme");
+        } catch (error) {}
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme =
+          stored === "dark" || stored === "light" ? stored : prefersDark ? "dark" : "light";
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bruno Giubilei",
+        "jobTitle": "Backend Developer",
+        "url": "https://brunogiubilei.github.io/brunogiubilei/",
+        "sameAs": [
+          "https://github.com/BrunoGiubilei",
+          "https://www.linkedin.com/in/bruno-nicolini-giubilei-740096210"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Sebastião do Paraíso",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
+  </head>
+
+  <body id="top">
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="BG. Bruno Giubilei, back to top">BG<span aria-hidden="true">.</span></a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
+            <button type="button" data-lang="en" aria-pressed="true" aria-label="English (EN)" title="English">EN</button>
+            <button type="button" data-lang="pt" aria-pressed="false" aria-label="Português (PT)" title="Português">PT</button>
+            <button type="button" data-lang="es" aria-pressed="false" aria-label="Español (ES)" title="Español">ES</button>
+          </div>
+
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to dark theme"
+          >
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow">Backend Developer · Minas Gerais, Brazil</span>
+            </p>
+            <h1 id="hero-title">Bruno Giubilei</h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              I build reliable backends, ERP integrations and the data tools around them.
+            </p>
+            <p class="hero-sub" data-i18n="hero.sub">
+              15+ years turning messy business processes into systems that just work.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://github.com/BrunoGiubilei" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" /></svg>
+                <span data-i18n="hero.github">GitHub</span>
+              </a>
+              <a class="btn" href="https://www.linkedin.com/in/bruno-nicolini-giubilei-740096210" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z" /></svg>
+                <span data-i18n="hero.linkedin">LinkedIn</span>
+              </a>
+              <a class="btn" href="mailto:brunogiubilei@gmail.com">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2L12 12.6 19.6 7H4.4zM20 8.9l-7.4 5.5a1 1 0 0 1-1.2 0L4 8.9V17h16V8.9z" /></svg>
+                <span data-i18n="hero.email">Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-terminal" aria-hidden="true">
+            <div class="terminal-bar">
+              <span class="terminal-tab">bash</span>
+              <span class="terminal-title">bruno@linux: ~</span>
+              <span class="terminal-bar-actions">+ ×</span>
+            </div>
+            <pre class="terminal-body"><span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> whoami
+<span class="t-out">bruno giubilei</span>
+<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> stack --focus
+<span class="t-out">java · spring · python · postgres</span>
+<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> status
+<span class="t-accent" data-i18n="hero.status">open to new opportunities</span>
+<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> <span class="t-cursor">▊</span></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container section-grid">
+          <div class="section-head">
+            <p class="section-kicker" data-i18n="about.kicker">01 · About</p>
+            <h2 id="about-title">
+              <span data-i18n="about.title1">Backend by trade,</span><br />
+              <span data-i18n="about.title2">curious by default.</span>
+            </h2>
+          </div>
+          <div class="section-body prose">
+            <p data-i18n="about.p1">
+              I'm a backend developer with 15+ years of experience, based in São Sebastião do Paraíso,
+              Minas Gerais, working remotely with teams across Brazil.
+            </p>
+            <p data-i18n="about.p2">
+              I specialize in ERP integrations (Protheus), webhook and queue-based systems in Java,
+              and data tooling with Python, Streamlit and PostgreSQL. I started my career modernizing
+              an ERP and building integrations with e-commerce platforms, and later worked at TOTVS,
+              Topcon and UP Vendas.
+            </p>
+            <p data-i18n="about.p3">
+              I also work across the stack with React, TypeScript, C#, MongoDB, Elasticsearch, AWS and
+              Linux. Right now I'm studying event-driven architecture with Kafka and improving my open
+              source projects.
+            </p>
+            <p class="prose-cta">
+              <span data-i18n="about.cta">Open to new opportunities.</span>
+              <a href="#contact" data-i18n="about.ctaLink">Let's talk →</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-head section-head-wide">
+            <p class="section-kicker" data-i18n="skills.kicker">02 · Skills</p>
+            <h2 id="skills-title" data-i18n="skills.title">The tools I reach for.</h2>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3 data-i18n="skills.backend">Backend</h3>
+              <ul class="chips">
+                <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>REST</li>
+                <li>Webhooks</li><li data-i18n="skills.hmac">HMAC signatures</li><li>Python</li><li>C#</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-i18n="skills.messaging">Messaging &amp; events</h3>
+              <ul class="chips">
+                <li>Kafka</li><li>Spring Kafka</li><li data-i18n="skills.consumerGroups">Consumer groups</li>
+                <li data-i18n="skills.idempotency">Idempotency</li><li data-i18n="skills.retryDlq">Retry &amp; DLQ</li>
+                <li data-i18n="skills.outbox">Outbox pattern</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-i18n="skills.integrations">Integrations</h3>
+              <ul class="chips">
+                <li>Protheus ERP</li><li data-i18n="skills.ecommerce">E-commerce platforms</li>
+                <li data-i18n="skills.eventDriven">Event-driven design</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-i18n="skills.data">Data</h3>
+              <ul class="chips">
+                <li>PostgreSQL</li><li data-i18n="skills.advancedSql">Advanced SQL</li><li>Flyway</li>
+                <li>MongoDB</li><li>Elasticsearch</li><li>Streamlit</li>
+                <li data-i18n="skills.dataAnalysis">Data analysis</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-i18n="skills.frontend">Frontend</h3>
+              <ul class="chips">
+                <li>React</li><li>TypeScript</li><li>Vite</li><li>HTML5</li><li>CSS</li>
+                <li data-i18n="skills.responsive">Responsive design</li><li>UX</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-i18n="skills.devops">DevOps &amp; cloud</h3>
+              <ul class="chips">
+                <li>Docker</li><li>Kubernetes (k3d)</li><li>Jenkins</li><li>Bitbucket Pipelines</li>
+                <li>Spinnaker</li><li>GitHub Actions</li><li>GCP (Pub/Sub, Dataflow, Spanner)</li>
+                <li>AWS</li><li>Linux</li><li>Git</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-i18n="skills.observability">Observability &amp; testing</h3>
+              <ul class="chips">
+                <li>Micrometer</li><li>Prometheus</li><li>Datadog</li>
+                <li>JUnit 5</li><li>Mockito</li><li>Vitest</li><li>Playwright</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-head section-head-wide">
+            <p class="section-kicker" data-i18n="projects.kicker">03 · Projects</p>
+            <h2 id="projects-title" data-i18n="projects.title">Things I've built.</h2>
+            <p class="section-intro" data-i18n="projects.intro">
+              Curated repositories, refreshed automatically from GitHub.
+            </p>
+          </div>
+
+          <div id="spotlight" class="spotlight"></div>
+
+          <div id="featured" class="featured-grid" aria-live="polite"></div>
+
+          <div class="projects-toolbar">
+            <h3 class="toolbar-title" id="all-projects-title" data-i18n="projects.all">All projects</h3>
+
+            <div class="controls" role="search">
+              <div class="field field-search">
+                <label class="visually-hidden" for="search-input" data-i18n="projects.searchLabel">Search projects</label>
+                <svg class="icon field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+                <input
+                  id="search-input"
+                  type="search"
+                  placeholder="Search by name, tag or topic…"
+                  data-i18n-placeholder="projects.searchPlaceholder"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="field">
+                <label class="visually-hidden" for="language-filter" data-i18n="projects.languageLabel">Filter by language</label>
+                <select id="language-filter">
+                  <option value="all">All languages</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label class="visually-hidden" for="sort-select" data-i18n="projects.sortLabel">Sort projects</label>
+                <select id="sort-select">
+                  <option value="featured" data-i18n="projects.sortFeatured">Sort: featured first</option>
+                  <option value="updated" data-i18n="projects.sortUpdated">Sort: recently updated</option>
+                  <option value="stars" data-i18n="projects.sortStars">Sort: most stars</option>
+                  <option value="name" data-i18n="projects.sortName">Sort: name (A–Z)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+
+          <div id="projects-grid" class="projects-grid" aria-labelledby="all-projects-title"></div>
+
+          <div id="projects-empty" class="empty-state" hidden>
+            <p data-i18n="projects.empty">No projects match those filters.</p>
+            <button class="btn btn-small" type="button" id="clear-filters" data-i18n="projects.clear">Clear filters</button>
+          </div>
+
+          <div id="projects-error" class="empty-state empty-error" hidden>
+            <p data-i18n="projects.errorTitle">I couldn't load the project list right now.</p>
+            <p class="muted" data-i18n="projects.errorHint">You can still browse everything on my GitHub profile.</p>
+            <a class="btn btn-small" href="https://github.com/BrunoGiubilei" target="_blank" rel="noopener" data-i18n="projects.errorAction">
+              Open GitHub profile
+            </a>
+          </div>
+
+          <noscript>
+            <p class="empty-state">
+              <span data-i18n="projects.noscriptTitle">The project list needs JavaScript to load.</span>
+              <a href="https://github.com/BrunoGiubilei" data-i18n="projects.noscriptLink">Browse my repositories on GitHub instead.</a>
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+        <div class="container section-grid">
+          <div class="section-head">
+            <p class="section-kicker" data-i18n="experience.kicker">04 · Experience</p>
+            <h2 id="experience-title" data-i18n="experience.title">Where I've worked.</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-when" data-i18n="experience.upVendasDates">Feb 2025 – Nov 2026</div>
+              <h3 class="timeline-role" data-i18n="experience.upVendasRole">Software Programmer</h3>
+              <p class="timeline-company">UP Vendas</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-when" data-i18n="experience.topconDates">May 2024 – Jan 2025</div>
+              <h3 class="timeline-role" data-i18n="experience.topconRole">Remote Developer</h3>
+              <p class="timeline-company">Topcon</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-when" data-i18n="experience.totvsDates">Jun 2021 – May 2024</div>
+              <h3 class="timeline-role" data-i18n="experience.totvsRole">Software Developer</h3>
+              <p class="timeline-company">TOTVS</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-when" data-i18n="experience.duzaniDates">Oct 2011 – Jun 2021</div>
+              <h3 class="timeline-role" data-i18n="experience.duzaniRole">Developer</h3>
+              <p class="timeline-company">Duzani Lingerie</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-card">
+            <div>
+              <p class="section-kicker" data-i18n="contact.kicker">05 · Contact</p>
+              <h2 id="contact-title" data-i18n="contact.title">Let's build something reliable.</h2>
+              <p class="contact-lead" data-i18n="contact.lead">
+                I'm open to backend, integration and data engineering roles, remote or around
+                Minas Gerais. The fastest way to reach me is email.
+              </p>
+            </div>
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:brunogiubilei@gmail.com">
+                <span class="contact-label" data-i18n="contact.email">Email</span>
+                <span class="contact-value">brunogiubilei@gmail.com</span>
+              </a>
+              <a class="contact-link" href="https://www.linkedin.com/in/bruno-nicolini-giubilei-740096210" target="_blank" rel="noopener">
+                <span class="contact-label" data-i18n="contact.linkedin">LinkedIn</span>
+                <span class="contact-value">/in/bruno-nicolini-giubilei</span>
+              </a>
+              <a class="contact-link" href="https://github.com/BrunoGiubilei" target="_blank" rel="noopener">
+                <span class="contact-label" data-i18n="contact.github">GitHub</span>
+                <span class="contact-value">@BrunoGiubilei</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p data-i18n="footer.copyright">© 2026 Bruno Giubilei. Built with plain HTML, CSS and JavaScript.</p>
+        <p class="footer-meta">
+          <span id="data-refreshed">Project data is refreshed automatically from GitHub.</span>
+          <a href="https://github.com/BrunoGiubilei/brunogiubilei" target="_blank" rel="noopener" data-i18n="footer.source">Site source</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/i18n.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
