@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:08:53.962Z",
+  "generatedAt": "2026-12-10T22:11:31.228Z",
   "owner": "BrunoGiubilei",
   "projects": [
     {
@@ -43,19 +43,19 @@
       "languages": [
         {
           "name": "Java",
-          "percent": 50.5
+          "percent": 51.7
         },
         {
           "name": "TypeScript",
-          "percent": 34.3
+          "percent": 33.3
         },
         {
           "name": "Shell",
-          "percent": 10.3
+          "percent": 10.2
         },
         {
           "name": "Python",
-          "percent": 4.4
+          "percent": 4.3
         },
         {
           "name": "Dockerfile",
@@ -71,7 +71,7 @@
         },
         {
           "name": "CSS",
-          "percent": 0.1
+          "percent": 0
         }
       ]
     },
@@ -410,18 +410,26 @@
       "description": "Jogo Carro",
       "url": "https://github.com/BrunoGiubilei/JogoCarro",
       "homepage": "https://brunogiubilei.github.io/JogoCarro/",
-      "language": "HTML",
+      "language": "JavaScript",
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-09T01:05:43Z",
+      "pushedAt": "2026-12-10T21:04:59Z",
       "createdAt": "2018-06-27T23:11:44Z",
       "archived": false,
       "license": null,
       "languages": [
         {
+          "name": "JavaScript",
+          "percent": 97.8
+        },
+        {
+          "name": "CSS",
+          "percent": 1.2
+        },
+        {
           "name": "HTML",
-          "percent": 100
+          "percent": 1
         }
       ]
     }
