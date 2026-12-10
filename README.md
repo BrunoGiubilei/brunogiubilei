@@ -14,7 +14,7 @@ I build reliable backends, ERP integrations and the data tools around them:
 
 | Project | What it is |
 | --- | --- |
-| [webhooks](https://github.com/BrunoGiubilei/webhooks) | Webhook receiver and ERP event processor: idempotency, retries, DLQ and observability on Kafka + PostgreSQL |
+| [webhooks](https://github.com/BrunoGiubilei/webhooks) | Webhook receiver and ERP event processor: HMAC v2 signatures, Kafka ack before the 202, two-layer idempotency, retries, DLQ and a React console |
 | [ciri](https://github.com/BrunoGiubilei/ciri) | niri-style window workflows, workspace scrolling and shortcuts on Linux Mint Cinnamon |
 | [vlc-ui](https://github.com/BrunoGiubilei/vlc-ui) | A modern VLC interface built with PySide6, QML and libVLC |
 | [meu-treino](https://github.com/BrunoGiubilei/meu-treino) | A workout tracker for the gym |

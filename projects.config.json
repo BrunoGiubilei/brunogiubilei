@@ -5,19 +5,19 @@
       "repo": "webhooks",
       "featured": true,
       "spotlight": true,
-      "tagline": "A webhook receiver and ERP event processor built with Spring Boot, Kafka and PostgreSQL.",
-      "problem": "ERP events arrive as signed webhooks and can never be lost or applied twice. This is an idempotent, observable Kafka pipeline with retries, a dead-letter topic and an ops console.",
+      "tagline": "A webhook receiver and ERP event processor built with Spring Boot, Kafka, PostgreSQL and a React console.",
+      "problem": "ERP events arrive as signed webhooks and can never be lost or applied twice. A study project around HMAC-SHA256 v2 signatures with anti-replay, Kafka ack before the 202 (503 on failure), two-layer idempotency, retries with a dead-letter topic, and an observable, security-scanned pipeline with a React console.",
       "demoUrl": null,
       "image": null,
-      "tags": ["Java", "Spring Boot", "Kafka", "PostgreSQL", "Kubernetes", "Observability"],
+      "tags": ["Java", "Spring Boot", "Kafka", "PostgreSQL", "React", "Kubernetes"],
       "translations": {
         "pt": {
-          "tagline": "Um receptor de webhooks e processador de eventos de ERP feito com Spring Boot, Kafka e PostgreSQL.",
-          "problem": "Eventos de ERP chegam como webhooks assinados e não podem se perder nem ser aplicados duas vezes. É um pipeline Kafka idempotente e observável, com retries, tópico de dead letter e console de operação."
+          "tagline": "Um receptor de webhooks e processador de eventos de ERP feito com Spring Boot, Kafka, PostgreSQL e console em React.",
+          "problem": "Eventos de ERP chegam como webhooks assinados e não podem se perder nem ser aplicados duas vezes. Projeto de estudo em torno de assinatura HMAC-SHA256 v2 com anti-replay, ack do Kafka antes do 202 (503 em caso de falha), idempotência em duas camadas, retries com dead letter e um pipeline observável e escaneado por segurança, com console em React."
         },
         "es": {
-          "tagline": "Un receptor de webhooks y procesador de eventos de ERP hecho con Spring Boot, Kafka y PostgreSQL.",
-          "problem": "Los eventos de ERP llegan como webhooks firmados y no pueden perderse ni aplicarse dos veces. Es un pipeline Kafka idempotente y observable, con reintentos, tópico de dead letter y consola de operación."
+          "tagline": "Un receptor de webhooks y procesador de eventos de ERP hecho con Spring Boot, Kafka, PostgreSQL y consola en React.",
+          "problem": "Los eventos de ERP llegan como webhooks firmados y no pueden perderse ni aplicarse dos veces. Proyecto de estudio en torno a firma HMAC-SHA256 v2 con anti-replay, ack de Kafka antes del 202 (503 si falla), idempotencia en dos capas, reintentos con dead letter y un pipeline observable y escaneado por seguridad, con consola en React."
         }
       }
     },
