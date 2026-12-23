@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:02:52.413Z",
+  "generatedAt": "2026-12-23T19:29:33.013Z",
   "owner": "BrunoGiubilei",
   "projects": [
     {
@@ -239,6 +239,54 @@
         {
           "name": "Shell",
           "percent": 0.7
+        }
+      ]
+    },
+    {
+      "repo": "G203Look",
+      "featured": true,
+      "spotlight": false,
+      "tagline": "GTK3 configuration app for the Logitech G203 LIGHTSYNC mouse, written in Go.",
+      "problem": "Official Logitech tooling doesn't cover Linux, and this model's firmware rejects the LED writes from Piper/ratbagctl. G203 Look talks directly to the mouse over hidraw: lighting effects with three zones, brightness, speed, DPI and autostart, remembering your last settings. Built with OpenCode and the SubQ Savant 1.4 agent.",
+      "demoUrl": null,
+      "image": null,
+      "tags": [
+        "Go",
+        "GTK3",
+        "HID",
+        "Linux",
+        "Desktop"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Um app de configuração GTK3 para o mouse Logitech G203 LIGHTSYNC, escrito em Go.",
+          "problem": "O software oficial da Logitech não cobre o Linux, e o firmware deste modelo rejeita os comandos de LED do Piper/ratbagctl. O G203 Look conversa direto com o mouse via hidraw: efeitos de iluminação com três zonas, brilho, velocidade, DPI e autostart, lembrando as últimas configurações. Desenvolvido com OpenCode e o agente SubQ Savant 1.4."
+        },
+        "es": {
+          "tagline": "Una app de configuración GTK3 para el ratón Logitech G203 LIGHTSYNC, escrita en Go.",
+          "problem": "El software oficial de Logitech no cubre Linux, y el firmware de este modelo rechaza los comandos LED de Piper/ratbagctl. G203 Look habla directamente con el ratón vía hidraw: efectos de iluminación con tres zonas, brillo, velocidad, DPI y autostart, recordando la última configuración. Desarrollado con OpenCode y el agente SubQ Savant 1.4."
+        }
+      },
+      "name": "G203Look",
+      "description": "GTK3 configuration app for the Logitech G203 LIGHTSYNC gaming mouse (046d:c092), written in Go.",
+      "url": "https://github.com/BrunoGiubilei/G203Look",
+      "homepage": null,
+      "language": "Go",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-23T19:18:11Z",
+      "createdAt": "2026-12-23T19:10:42Z",
+      "archived": false,
+      "license": "MIT",
+      "languages": [
+        {
+          "name": "Go",
+          "percent": 98.7
+        },
+        {
+          "name": "Makefile",
+          "percent": 1.3
         }
       ]
     },
