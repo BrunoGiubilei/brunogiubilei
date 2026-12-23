@@ -420,11 +420,10 @@
   }
 
   function renderProjects() {
-    var others = state.projects.filter(function (project) {
-      return !project.featured && !project.spotlight;
-    });
+    // Every project shows up here, including the spotlight and featured ones.
+    var all = state.projects;
 
-    if (!others.length) {
+    if (!all.length) {
       els.toolbar.hidden = true;
       els.results.textContent = "";
       els.grid.innerHTML = "";
@@ -435,13 +434,13 @@
     els.toolbar.hidden = false;
 
     var query = state.query.trim().toLowerCase();
-    var filtered = others.filter(function (project) {
+    var filtered = all.filter(function (project) {
       var languageOk = state.language === "all" || project.language === state.language;
       return languageOk && matches(project, query);
     });
     var sorted = sortProjects(filtered);
 
-    els.results.textContent = resultsLabel(sorted.length, others.length);
+    els.results.textContent = resultsLabel(sorted.length, all.length);
 
     els.grid.innerHTML = sorted
       .map(function (project) {
@@ -467,7 +466,7 @@
   function populateLanguageFilter(projects) {
     var languages = [];
     projects.forEach(function (project) {
-      if (!project.featured && !project.spotlight && project.language && languages.indexOf(project.language) === -1) {
+      if (project.language && languages.indexOf(project.language) === -1) {
         languages.push(project.language);
       }
     });
