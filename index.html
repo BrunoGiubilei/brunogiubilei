@@ -159,21 +159,44 @@
             </div>
           </div>
 
-          <div class="hero-terminal" aria-hidden="true">
+          <div class="hero-terminal" id="hero-terminal">
             <div class="terminal-bar">
               <span class="terminal-tab">bash</span>
-              <span class="terminal-title">bruno@linux: ~</span>
-              <span class="terminal-bar-actions">+ ×</span>
+              <span class="terminal-title" id="terminal-title">bruno@linux: ~</span>
+              <span class="terminal-bar-actions" aria-hidden="true">+ ×</span>
+              <button class="terminal-exit" id="terminal-exit" type="button" hidden>q · exit</button>
             </div>
-            <pre class="terminal-body"><span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> whoami
-<span class="t-out">bruno giubilei</span>
-<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> stack --focus
-<span class="t-out">java · spring · python · postgres</span>
-<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> ai --stack
-<span class="t-out">copilot · gemini · claude · opencode</span>
-<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> status
-<span class="t-accent" data-i18n="hero.status">open to new opportunities</span>
-<span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> <span class="t-cursor">▊</span></pre>
+            <div class="terminal-body">
+              <div class="terminal-screen">
+                <div class="terminal-scroll" id="terminal-scroll">
+                  <div class="terminal-output" id="terminal-output" role="log" aria-live="polite" aria-label="Terminal output">
+                    <noscript>
+                      <div class="term-line"><span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> whoami</div>
+                      <div class="term-line t-out">bruno giubilei</div>
+                      <div class="term-line"><span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> stack --focus</div>
+                      <div class="term-line t-out">java · spring · python · postgres</div>
+                      <div class="term-line"><span class="t-user">bruno@linux</span><span class="t-prompt">:~$</span> status</div>
+                      <div class="term-line t-accent">open to new opportunities</div>
+                    </noscript>
+                  </div>
+                  <pre class="terminal-mode" id="terminal-mode" hidden aria-label="Terminal program"></pre>
+                </div>
+                <div class="terminal-input-line" id="terminal-input-line" hidden>
+                  <span class="t-user" id="terminal-prompt-user">bruno@linux</span><span class="t-prompt" id="terminal-prompt-path">:~$</span>
+                  <span class="t-cursor terminal-idle-cursor" aria-hidden="true">▊</span>
+                  <input
+                    class="terminal-input"
+                    id="terminal-input"
+                    type="text"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    autocorrect="off"
+                    spellcheck="false"
+                    aria-label="Terminal command input"
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -536,5 +559,6 @@
 
     <script src="js/i18n.js" defer></script>
     <script src="js/app.js" defer></script>
+    <script src="js/terminal.js" defer></script>
   </body>
 </html>
