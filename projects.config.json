@@ -117,6 +117,25 @@
       }
     },
     {
+      "repo": "stayflow",
+      "featured": true,
+      "tagline": "A fictional short-term rental PMS built with Laravel, Angular and MySQL.",
+      "problem": "Managing properties, units, bookings and invoices by hand invites double-bookings and lost payments. StayFlow is a short-term rental PMS study project built end to end to practice a LAMP + Angular stack: Sanctum token auth with roles, transactional bookings that lock the unit row so it can never be double-booked, invoices generated on confirmation with partial payments, and a financial dashboard. Built with OpenCode and the SubQ Savant 1.4 agent, with CI running PHPUnit, PHPStan/Larastan level 7 and Pint.",
+      "demoUrl": null,
+      "image": null,
+      "tags": ["PHP", "Laravel", "Angular", "MySQL", "Docker"],
+      "translations": {
+        "pt": {
+          "tagline": "Um projeto de estudo de PMS para locação por temporada, feito com Laravel, Angular e MySQL.",
+          "problem": "Gerenciar propriedades, unidades, reservas e faturas na mão abre espaço para reservas duplicadas e pagamentos perdidos. O StayFlow é um PMS fictício de locação por temporada, construído de ponta a ponta para praticar uma stack LAMP + Angular: autenticação por token com papéis, reservas transacionais com lock da linha da unidade para nunca haver overbooking, faturas geradas na confirmação com pagamentos parciais e dashboard financeiro. Desenvolvido com OpenCode e o agente SubQ Savant 1.4, com CI rodando PHPUnit, PHPStan/Larastan nível 7 e Pint."
+        },
+        "es": {
+          "tagline": "Un proyecto de estudio de PMS para alquiler vacacional, hecho con Laravel, Angular y MySQL.",
+          "problem": "Gestionar propiedades, unidades, reservas y facturas a mano abre la puerta a dobles reservas y pagos perdidos. StayFlow es un PMS ficticio de alquiler vacacional construido de punta a punta para practicar un stack LAMP + Angular: autenticación por token con roles, reservas transaccionales con bloqueo de fila de la unidad para que nunca haya overbooking, facturas generadas al confirmar con pagos parciales y dashboard financiero. Desarrollado con OpenCode y el agente SubQ Savant 1.4, con CI ejecutando PHPUnit, PHPStan/Larastan nivel 7 y Pint."
+        }
+      }
+    },
+    {
       "repo": "SpectrumChoice",
       "featured": false,
       "tagline": "A 2D puzzle-platformer built with Phaser 4, TypeScript and Vite.",
