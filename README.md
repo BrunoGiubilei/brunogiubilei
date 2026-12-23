@@ -18,6 +18,7 @@ I build reliable backends, ERP integrations and the data tools around them:
 | [ciri](https://github.com/BrunoGiubilei/ciri) | niri-style window workflows, workspace scrolling and shortcuts on Linux Mint Cinnamon |
 | [vlc-ui](https://github.com/BrunoGiubilei/vlc-ui) | A modern VLC interface built with PySide6, QML and libVLC |
 | [meu-treino](https://github.com/BrunoGiubilei/meu-treino) | A workout tracker for the gym |
+| [G203Look](https://github.com/BrunoGiubilei/G203Look) | GTK3 config app for the Logitech G203 mouse in Go: lighting effects, DPI and autostart, talking straight to the hardware over hidraw. Built with OpenCode and the SubQ Savant 1.4 agent |
 
 ## Tools I reach for
 
