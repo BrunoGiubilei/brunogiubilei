@@ -21,6 +21,7 @@ I build reliable backends, ERP integrations and the data tools around them:
 | [G203Look](https://github.com/BrunoGiubilei/G203Look) | GTK3 config app for the Logitech G203 mouse in Go: lighting effects, DPI and autostart, talking straight to the hardware over hidraw. Built with OpenCode and the SubQ Savant 1.4 agent |
 | [ulmo](https://github.com/BrunoGiubilei/ulmo) | Short-term rain nowcasting for the IPMet/UNESP radars: advects rain cells with the official motion vectors and answers "will it rain here, and when?" for any point, with a PWA, SQLite history and Termux alerts |
 | [stayflow](https://github.com/BrunoGiubilei/stayflow) | Short-term rental PMS study project: Laravel API + Angular, role-based auth, double-booking-proof bookings with row locks, invoices with partial payments and a financial dashboard |
+| [meeting-translator](https://github.com/BrunoGiubilei/meeting-translator) | Real-time meeting copilot in Qt: captures system audio and mic, transcribes with faster-whisper, translates EN/PT and suggests answers to detected questions via an OpenAI-compatible API. Built with OpenCode and the SubQ Savant 1.4 agent |
 
 ## Tools I reach for
 

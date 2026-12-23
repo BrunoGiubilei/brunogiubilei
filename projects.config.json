@@ -136,6 +136,25 @@
       }
     },
     {
+      "repo": "meeting-translator",
+      "featured": true,
+      "tagline": "A Qt desktop copilot that listens to both sides of a meeting, transcribes and translates them in real time, and suggests answers to questions.",
+      "problem": "Keeping up with an English meeting while preparing an answer is hard. Meeting Translator captures the system output and the microphone at the same time, transcribes both locally with faster-whisper, translates the other side into Portuguese and your speech into English, and detects questions to suggest a reply through an OpenAI-compatible API. Audio never leaves the machine (only text goes to the LLM), and an overlay mode keeps the captions on top of any window. Built with OpenCode and the SubQ Savant 1.4 agent.",
+      "demoUrl": null,
+      "image": null,
+      "tags": ["Python", "PySide6", "Whisper", "LLM", "Desktop"],
+      "translations": {
+        "pt": {
+          "tagline": "Um copiloto de reuniões em Qt que escuta os dois lados, transcreve e traduz em tempo real e sugere respostas para as perguntas.",
+          "problem": "Acompanhar uma reunião em inglês enquanto se prepara uma resposta é difícil. O Meeting Translator captura a saída do sistema e o microfone ao mesmo tempo, transcreve os dois localmente com o faster-whisper, traduz o outro lado para português e a sua fala para inglês, e detecta perguntas para sugerir uma resposta via API compatível com OpenAI. O áudio nunca sai da máquina (só o texto vai para o LLM), e um modo overlay mantém as legendas sobre qualquer janela. Desenvolvido com OpenCode e o agente SubQ Savant 1.4."
+        },
+        "es": {
+          "tagline": "Un copiloto de reuniones en Qt que escucha ambos lados, transcribe y traduce en tiempo real, y sugiere respuestas a las preguntas.",
+          "problem": "Seguir una reunión en inglés mientras se prepara una respuesta es difícil. Meeting Translator captura la salida del sistema y el micrófono a la vez, transcribe ambos localmente con faster-whisper, traduce al otro lado al portugués y tu voz al inglés, y detecta preguntas para sugerir una respuesta vía una API compatible con OpenAI. El audio nunca sale de la máquina (solo el texto va al LLM), y un modo overlay mantiene los subtítulos sobre cualquier ventana. Desarrollado con OpenCode y el agente SubQ Savant 1.4."
+        }
+      }
+    },
+    {
       "repo": "SpectrumChoice",
       "featured": false,
       "tagline": "A 2D puzzle-platformer built with Phaser 4, TypeScript and Vite.",
