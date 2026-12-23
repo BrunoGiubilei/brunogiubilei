@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:29:33.013Z",
+  "generatedAt": "2026-12-23T21:04:30.290Z",
   "owner": "BrunoGiubilei",
   "projects": [
     {
@@ -287,6 +287,73 @@
         {
           "name": "Makefile",
           "percent": 1.3
+        }
+      ]
+    },
+    {
+      "repo": "ulmo",
+      "featured": true,
+      "spotlight": false,
+      "tagline": "Short-term rain nowcasting with the IPMet/UNESP weather radars: will it rain here, and when?",
+      "problem": "The IPMet site only shows rain on a static infographic. Ulmo advects the radar cells with the official motion vectors, computes a probabilistic ensemble forecast for any point in coverage and answers whether rain is coming and when it will stop. Python with no third-party packages, animated timeline, PWA, SQLite history and Termux notifications.",
+      "demoUrl": "https://brunogiubilei.github.io/ulmo/",
+      "image": null,
+      "tags": [
+        "Python",
+        "PWA",
+        "SQLite",
+        "Termux",
+        "Nowcasting"
+      ],
+      "translations": {
+        "pt": {
+          "tagline": "Nowcasting de chuva de curto prazo com os radares do IPMet/UNESP: vai chover aqui, e quando?",
+          "problem": "O site do IPMet só mostra a chuva em um infográfico estático. O Ulmo desloca as células de radar com os vetores oficiais de movimento, calcula uma previsão probabilística por ensemble para qualquer ponto na cobertura e responde se a chuva está vindo e quando vai parar. Python sem dependências externas, linha do tempo animada, PWA, histórico em SQLite e notificações via Termux."
+        },
+        "es": {
+          "tagline": "Nowcasting de lluvia a corto plazo con los radares del IPMet/UNESP: ¿va a llover aquí, y cuándo?",
+          "problem": "El sitio del IPMet solo muestra la lluvia en una infografía estática. Ulmo desplaza las celdas del radar con los vectores oficiales de movimiento, calcula una previsión probabilística por ensemble para cualquier punto de la cobertura y responde si la lluvia viene y cuándo parará. Python sin dependencias externas, línea de tiempo animada, PWA, historial en SQLite y notificaciones vía Termux."
+        }
+      },
+      "name": "ulmo",
+      "description": "Short-term rain nowcasting with the IPMet/UNESP weather radars (PWA + SQLite + Termux)",
+      "url": "https://github.com/BrunoGiubilei/ulmo",
+      "homepage": null,
+      "language": "Python",
+      "topics": [
+        "ipmet",
+        "nowcasting",
+        "pwa",
+        "python",
+        "termux",
+        "weather-radar"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-23T20:55:12Z",
+      "createdAt": "2026-12-23T20:50:12Z",
+      "archived": false,
+      "license": "MIT",
+      "languages": [
+        {
+          "name": "Python",
+          "percent": 62
+        },
+        {
+          "name": "JavaScript",
+          "percent": 23.3
+        },
+        {
+          "name": "CSS",
+          "percent": 7.9
+        },
+        {
+          "name": "HTML",
+          "percent": 6
+        },
+        {
+          "name": "Shell",
+          "percent": 0.8
         }
       ]
     },
