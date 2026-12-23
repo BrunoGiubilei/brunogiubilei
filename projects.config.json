@@ -155,6 +155,25 @@
       }
     },
     {
+      "repo": "english-trainer",
+      "featured": true,
+      "tagline": "A local-first English trainer for job interviews, built with Laravel, Angular and a Python speech service (Whisper + Piper).",
+      "problem": "Preparing for an interview in another language means speaking out loud, but most apps only quiz you. English Trainer runs entirely on your machine: Whisper transcribes your answer, a word-level diff scores it against the expected sentence, and free interview answers get WPM, filler-word and repetition metrics. Practice content is generated from your own profile and the job description through an OpenAI-compatible API (key encrypted at rest), alongside SM-2 vocabulary reviews and a progress dashboard. No accounts, no telemetry. Built with OpenCode and the SubQ Savant 1.4 agent.",
+      "demoUrl": null,
+      "image": null,
+      "tags": ["PHP", "Laravel", "Angular", "Python", "Whisper"],
+      "translations": {
+        "pt": {
+          "tagline": "Um treinador de inglês local-first para entrevistas de emprego, feito com Laravel, Angular e um serviço de fala em Python (Whisper + Piper).",
+          "problem": "Se preparar para uma entrevista em outro idioma significa falar em voz alta, mas a maioria dos apps só faz quiz. O English Trainer roda inteiramente na sua máquina: o Whisper transcreve a sua resposta, um diff palavra a palavra pontua contra a frase esperada, e respostas livres de entrevista recebem métricas de WPM, vícios de linguagem e repetição. O conteúdo de prática é gerado a partir do seu perfil e da descrição da vaga via API compatível com OpenAI (chave criptografada em repouso), junto com revisões de vocabulário SM-2 e um painel de progresso. Sem contas, sem telemetria. Desenvolvido com OpenCode e o agente SubQ Savant 1.4."
+        },
+        "es": {
+          "tagline": "Un entrenador de inglés local-first para entrevistas de trabajo, hecho con Laravel, Angular y un servicio de voz en Python (Whisper + Piper).",
+          "problem": "Prepararse para una entrevista en otro idioma significa hablar en voz alta, pero la mayoría de las apps solo te hacen preguntas tipo quiz. English Trainer se ejecuta por completo en tu máquina: Whisper transcribe tu respuesta, un diff palabra por palabra la puntúa contra la frase esperada, y las respuestas libres de entrevista reciben métricas de WPM, muletillas y repetición. El contenido de práctica se genera a partir de tu perfil y la descripción del puesto vía una API compatible con OpenAI (clave cifrada en reposo), junto con repasos de vocabulario SM-2 y un panel de progreso. Sin cuentas, sin telemetría. Desarrollado con OpenCode y el agente SubQ Savant 1.4."
+        }
+      }
+    },
+    {
       "repo": "SpectrumChoice",
       "featured": false,
       "tagline": "A 2D puzzle-platformer built with Phaser 4, TypeScript and Vite.",

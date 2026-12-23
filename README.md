@@ -22,6 +22,7 @@ I build reliable backends, ERP integrations and the data tools around them:
 | [ulmo](https://github.com/BrunoGiubilei/ulmo) | Short-term rain nowcasting for the IPMet/UNESP radars: advects rain cells with the official motion vectors and answers "will it rain here, and when?" for any point, with a PWA, SQLite history and Termux alerts |
 | [stayflow](https://github.com/BrunoGiubilei/stayflow) | Short-term rental PMS study project: Laravel API + Angular, role-based auth, double-booking-proof bookings with row locks, invoices with partial payments and a financial dashboard |
 | [meeting-translator](https://github.com/BrunoGiubilei/meeting-translator) | Real-time meeting copilot in Qt: captures system audio and mic, transcribes with faster-whisper, translates EN/PT and suggests answers to detected questions via an OpenAI-compatible API. Built with OpenCode and the SubQ Savant 1.4 agent |
+| [english-trainer](https://github.com/BrunoGiubilei/english-trainer) | Local-first English trainer for job interviews: speech-scored read-aloud drills, guided answers, SM-2 vocabulary and AI-generated practice, built with Laravel, Angular and a Python speech service (Whisper + Piper) |
 
 ## Tools I reach for
 
